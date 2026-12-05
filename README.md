@@ -10,10 +10,10 @@
 
 <br/>
 
-[[Batuhan Bayatlı](https://img.shields.io/badge/Geliştirici-Batuhan%20Bayatlı-1E3A5F?style=for-the-badge&logo=github)](https://www.linkedin.com/in/batuhanbayatlı)
-[[MIT](https://img.shields.io/badge/Lisans-MIT-2563EB?style=for-the-badge)](LICENSE)
-[[Türkçe](https://img.shields.io/badge/Dil-Türkçe-E11D48?style=for-the-badge)](README.md)
-[[Şablon](https://img.shields.io/badge/Şablon-60%2B-0EA5E9?style=for-the-badge)](#-şablon-kütüphanesi)
+[Developer](https://img.shields.io/badge/Developer-Batuhan_Bayatli-1E3A5F?style=for-the-badge)
+[License](https://img.shields.io/badge/License-MIT-2563EB?style=for-the-badge)
+[Language](https://img.shields.io/badge/Language-Turkish-E11D48?style=for-the-badge)
+[Templates](https://img.shields.io/badge/Templates-60+-0EA5E9?style=for-the-badge)
 
 <br/>
 
@@ -209,13 +209,13 @@ Fikrin varsa **Issues** aç, çekinme!
 
 ## 👨‍💻 Geliştirici
 
-<img src="https://img.shields.io/badge/BB-Batuhan%20Bayatlı-1E3A5F?style=for-the-badge&labelColor=1E3A5F" />
+**Batuhan Bayatli**
 
 ### **Batuhan Bayatlı**
 
 **bDilekçe — Akıllı Dilekçe Hazırlama Platformu**
 
-[[LinkedIn](https://img.shields.io/badge/LinkedIn-Bağlan-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/batuhanbayatlı)
+[LinkedIn - Batuhan Bayatli](https://www.linkedin.com/in/batuhanbayatl%C4%B1)
 
 <br/>
 
